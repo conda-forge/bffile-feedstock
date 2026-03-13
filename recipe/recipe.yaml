@@ -40,7 +40,7 @@ tests:
 about:
   summary: Yet another Bio-Formats wrapper for python
   license: BSD-3-Clause
-  license_file: LICENSE/LICENSE
+  license_file: LICENSE/LICENSE_FORMATS_GPL
   homepage: https://github.com/imaging-formats/bffile
 
 extra:
