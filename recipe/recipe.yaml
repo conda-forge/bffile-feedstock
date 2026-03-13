@@ -38,8 +38,8 @@ tests:
       pip_check: true
 
 about:
-  summary: Yet another Bio-Formats wrapper for python
-  license: BSD-3-Clause
+  summary: Modern Bio-Formats wrapper with clean lazy Python API
+  license: GPL-2.0-or-later
   license_file: LICENSE/LICENSE_FORMATS_GPL
   homepage: https://github.com/imaging-formats/bffile
 
