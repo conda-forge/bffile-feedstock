@@ -5,9 +5,9 @@ Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/bffile-feedstoc
 
 Home: https://github.com/imaging-formats/bffile
 
-Package license: BSD-3-Clause
+Package license: GPL-2.0-or-later
 
-Summary: Yet another Bio-Formats wrapper for python
+Summary: Modern Bio-Formats wrapper with clean lazy Python API
 
 Current build status
 ====================
