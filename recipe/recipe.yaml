@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 0.1.0
+  version: "0.1.1"
 
 package:
   name: bffile
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/b/bffile/bffile-${{ version }}.tar.gz
-  sha256: 9a751f2a325a9bf61a9ec210af147c6c8e5a21e74bc843570e45653ddb4cc25d
+  sha256: bf9b792506e4381288b2fb75b4004e12d52ca1cfaefb039845c649b20aeeca3b
 
 build:
   number: 0
@@ -38,9 +38,9 @@ tests:
       pip_check: true
 
 about:
-  summary: Yet another Bio-Formats wrapper for python
-  license: BSD-3-Clause
-  license_file: LICENSE/LICENSE
+  summary: Modern Bio-Formats wrapper with clean lazy Python API
+  license: GPL-2.0-or-later
+  license_file: LICENSE/LICENSE_FORMATS_GPL
   homepage: https://github.com/imaging-formats/bffile
 
 extra:
