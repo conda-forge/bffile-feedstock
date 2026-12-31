@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.1"
+  version: "0.2.0"
 
 package:
   name: bffile
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/b/bffile/bffile-${{ version }}.tar.gz
-  sha256: bf9b792506e4381288b2fb75b4004e12d52ca1cfaefb039845c649b20aeeca3b
+  sha256: 0fba8975c4aca2b41e5bff4340e4884b2c71e5c9a11c8436d4c9d9418273a78a
 
 build:
   number: 0
@@ -26,7 +26,7 @@ requirements:
     - python >=${{ python_min }}
     - numpy >=2.1.0
     - ome-types >=0.6.3
-    - scyjava >=1.12.2
+    - scyjava >=1.12.3
 
 tests:
   - python:
